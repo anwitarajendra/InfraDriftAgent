@@ -1,12 +1,13 @@
 import pytest
 from pydantic import ValidationError
 
-from common.models import ChangeEvent, ChangeKind, Ecosystem, Finding
+from common.models import ChangeEvent, ChangeKind, Ecosystem, Finding, Source
 
 
 def make_event() -> ChangeEvent:
     return ChangeEvent(
         ecosystem=Ecosystem.KUBERNETES,
+        source=Source.K8S_DEPRECATIONS,
         name="batch/v1beta1 CronJob",
         from_version="1.24",
         to_version="1.25",

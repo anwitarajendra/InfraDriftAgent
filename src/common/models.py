@@ -14,6 +14,15 @@ class Ecosystem(StrEnum):
     GITHUB_ACTIONS = "github_actions"
 
 
+class Source(StrEnum):
+    """Where a ChangeEvent was learned from (not what it affects)."""
+
+    GITHUB_RELEASES = "github_releases"
+    TERRAFORM_REGISTRY = "terraform_registry"
+    HELM_REPO = "helm_repo"
+    K8S_DEPRECATIONS = "k8s_deprecations"
+
+
 class ChangeKind(StrEnum):
     BREAKING = "breaking"
     DEPRECATION = "deprecation"
@@ -33,8 +42,9 @@ class ChangeEvent(BaseModel):
     """Produced by the watcher: one upstream change that may break users."""
 
     ecosystem: Ecosystem
+    source: Source
     name: str
-    from_version: str
+    from_version: str | None = None
     to_version: str
     kind: ChangeKind
     notes_text: str
@@ -51,6 +61,7 @@ class Finding(BaseModel):
     line_end: int
     snippet: str
     confidence: float = Field(ge=0, le=1)
+    current_version: str | None = None
 
 
 class Patch(BaseModel):
