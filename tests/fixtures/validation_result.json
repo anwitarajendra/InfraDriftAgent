@@ -1,0 +1,24 @@
+{
+  "finding_id": "find-cronjob-001",
+  "passed": true,
+  "checks": [
+    {
+      "name": "yamllint",
+      "passed": true,
+      "log": "0 errors, 0 warnings\n",
+      "duration_s": 0.18
+    },
+    {
+      "name": "kubeconform",
+      "passed": true,
+      "log": "k8s/cronjob.yaml - CronJob nightly-cleanup is valid\n",
+      "duration_s": 0.42
+    },
+    {
+      "name": "conftest",
+      "passed": true,
+      "log": "1 test, 1 passed, 0 warnings, 0 failures\n",
+      "duration_s": 0.31
+    }
+  ]
+}

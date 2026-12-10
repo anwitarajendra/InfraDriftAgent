@@ -1,0 +1,6 @@
+{
+  "name": "kubeconform",
+  "passed": true,
+  "log": "k8s/cronjob.yaml - CronJob nightly-cleanup is valid\n",
+  "duration_s": 0.42
+}
