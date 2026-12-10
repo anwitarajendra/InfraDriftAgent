@@ -1,0 +1,7 @@
+{
+  "finding_id": "find-cronjob-001",
+  "unified_diff": "--- a/k8s/cronjob.yaml\n+++ b/k8s/cronjob.yaml\n@@ -1,4 +1,4 @@\n-apiVersion: batch/v1beta1\n+apiVersion: batch/v1\n kind: CronJob\n metadata:\n   name: nightly-cleanup\n",
+  "explanation": "Update CronJob apiVersion from removed batch/v1beta1 to batch/v1 for Kubernetes 1.25+.",
+  "risk": "low",
+  "source": "rules"
+}

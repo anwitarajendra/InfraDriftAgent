@@ -1,0 +1,19 @@
+{
+  "id": "find-cronjob-001",
+  "event": {
+    "ecosystem": "kubernetes",
+    "source": "k8s_deprecations",
+    "name": "batch/v1beta1 CronJob",
+    "from_version": "1.24",
+    "to_version": "1.25",
+    "kind": "breaking",
+    "notes_text": "batch/v1beta1 CronJob is removed in Kubernetes 1.25; migrate to batch/v1.",
+    "source_url": "https://kubernetes.io/docs/reference/using-api/deprecation-guide/#cronjob-v125"
+  },
+  "file_path": "k8s/cronjob.yaml",
+  "line_start": 1,
+  "line_end": 4,
+  "snippet": "apiVersion: batch/v1beta1\nkind: CronJob\nmetadata:\n  name: nightly-cleanup",
+  "confidence": 0.98,
+  "current_version": "batch/v1beta1"
+}

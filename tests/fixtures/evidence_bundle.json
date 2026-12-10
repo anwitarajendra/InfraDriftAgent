@@ -1,0 +1,6 @@
+{
+  "finding_id": "find-cronjob-001",
+  "markdown": "## Evidence Bundle: find-cronjob-001\n\n- **File:** `k8s/cronjob.yaml`\n- **Change:** `batch/v1beta1` -> `batch/v1`\n- **Checks:** `yamllint` (PASS), `kubeconform` (PASS), `conftest` (PASS)\n",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "signature_path": "evidence/find-cronjob-001.bundle.sig"
+}
