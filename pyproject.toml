@@ -11,6 +11,8 @@ requires-python = ">=3.12"
 dependencies = [
   "pydantic>=2",
   "httpx",
+  "PyJWT[crypto]",
+  "python-dotenv",
 ]
 
 [project.optional-dependencies]
