@@ -1,0 +1,42 @@
+[
+  {
+    "id": 182900001,
+    "tag_name": "v4.2.0",
+    "name": "v4.2.0",
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2024-09-24T14:12:00Z",
+    "html_url": "https://github.com/actions/checkout/releases/tag/v4.2.0",
+    "body": "## What's Changed\n* Add `persist-credentials` deprecation warning when used with untrusted PR targets.\n* Requires Node 20 runner."
+  },
+  {
+    "id": 175400002,
+    "tag_name": "v4.1.7",
+    "name": "v4.1.7",
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2024-06-13T18:45:00Z",
+    "html_url": "https://github.com/actions/checkout/releases/tag/v4.1.7",
+    "body": "Bug fixes and dependency updates."
+  },
+  {
+    "id": 183000003,
+    "tag_name": "v5.0.0-rc.1",
+    "name": "v5.0.0-rc.1",
+    "draft": false,
+    "prerelease": true,
+    "published_at": "2024-10-01T09:00:00Z",
+    "html_url": "https://github.com/actions/checkout/releases/tag/v5.0.0-rc.1",
+    "body": "Release candidate."
+  },
+  {
+    "id": 183000004,
+    "tag_name": "v5.0.0-draft",
+    "name": "Draft release",
+    "draft": true,
+    "prerelease": false,
+    "published_at": null,
+    "html_url": "https://github.com/actions/checkout/releases/tag/v5.0.0-draft",
+    "body": "Work in progress."
+  }
+]
