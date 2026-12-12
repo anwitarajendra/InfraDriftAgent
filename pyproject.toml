@@ -13,6 +13,7 @@ dependencies = [
   "httpx",
   "PyJWT[crypto]",
   "python-dotenv",
+  "pyyaml",
 ]
 
 [project.optional-dependencies]
