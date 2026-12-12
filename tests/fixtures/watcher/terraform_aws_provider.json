@@ -1,0 +1,7 @@
+{
+  "id": "hashicorp/aws",
+  "namespace": "hashicorp",
+  "name": "aws",
+  "version": "5.1.0",
+  "source": "https://github.com/hashicorp/terraform-provider-aws"
+}
