@@ -1,0 +1,10 @@
+{
+  "versions": [
+    {"version": "3.76.0", "protocols": ["5.0"]},
+    {"version": "3.76.1", "protocols": ["5.0"]},
+    {"version": "4.0.0", "protocols": ["5.0"]},
+    {"version": "5.0.0-rc1", "protocols": ["5.0"]},
+    {"version": "5.0.0", "protocols": ["5.0"]},
+    {"version": "5.1.0", "protocols": ["5.0"]}
+  ]
+}
